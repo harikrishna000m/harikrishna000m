@@ -1,16 +1,52 @@
-## Hi there 👋
+# Hi 👋 I'm Harikrishna M
 
-<!--
-**harikrishna000m/harikrishna000m** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 BCA Student  
+💻 Java Backend Developer  
+📚 DBMS & Data Structures Enthusiast  
+🚀 Currently learning Full Stack Development  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠 Technical Skills
+
+- Java
+- C Programming
+- R Programming
+- MySQL
+- Data Structures
+- DBMS
+- Cloud Computing
+- Git & GitHub
+
+---
+
+## 📂 Projects
+
+### 📚 Library Management System
+A console-based Library Management System developed using Java and MySQL.
+
+**Features:**
+- Admin Login
+- Book & Student CRUD operations
+- Issue & Return with Fine Calculation
+- JOIN Queries
+- Search functionality
+- JDBC Integration
+
+🔗 Repository:  
+https://github.com/harikrishna000m/Library-Management-System-Java
+
+---
+
+## 📈 Currently Working On
+
+- Improving Java Backend Skills
+- Learning Spring Boot
+- Building Portfolio Projects
+
+---
+
+## 📫 Connect With Me
+
+- LinkedIn: https://www.linkedin.com/in/harikrishna-m-62535a36a?utm_source=share_via&utm_content=profile&utm_medium=member_android
+- Email: Harikrishna000m@gmail.com
